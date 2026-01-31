@@ -46,7 +46,7 @@ Order of chunks is not mandatory, the following serialization is valid as well
 1:{"name":"John","age":25}
 ```
 
-[!Note]
+>[!NOTE]
 > React usually doesn't do references at JSON objects to share common info at them to DRY it, however, if you did references in serialized data feeded to react deserializer, it will understand it well.
 
 ## Javascript Primitives
@@ -101,10 +101,10 @@ For example `3:o5,Hello` mean chunk id 3, tag `o` (Uint8Array), length 5 bytes i
 
 Each typed array type have its own tag: `A` for ArrayBuffer, `O` for Int8Array, `o` for Uint8Array, `U` for Uint8ClampedArray, `S` for Int16Array, `s` for Uint16Array, `L` for Int32Array, `l` for Uint32Array, `G` for Float32Array, `g` for Float64Array, `M` for BigInt64Array, `m` for BigUint64Array and `V` for DataView.
 
-[!Note]
+>[!Note]
 > Only symbols created with `Symbol.for()` can be serialized. Local symbols created with `Symbol()` will throw an error.
 
-[!Note]
+>[!Note]
 > Long strings (roughly over 1KB) also switch to binary format using tag `T` instead of being encoded as json string.
 
 ## React Elements
